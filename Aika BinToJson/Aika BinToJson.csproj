@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{17047BD9-8C5F-4170-8B46-4A923A0B8E40}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Aika_BinToJson</RootNamespace>
+    <AssemblyName>Aika_BinToJson</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2-beta1\lib\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Convertion\BaseConvert.cs" />
+    <Compile Include="Convertion\Dialog.cs" />
+    <Compile Include="Convertion\ExpList.cs" />
+    <Compile Include="Convertion\ConvertCore.cs" />
+    <Compile Include="Convertion\GearCore.cs" />
+    <Compile Include="Convertion\ItemEffect.cs" />
+    <Compile Include="Convertion\ItemList.cs" />
+    <Compile Include="Convertion\MakeItems.cs" />
+    <Compile Include="Convertion\Map.cs" />
+    <Compile Include="Convertion\Mn.cs" />
+    <Compile Include="Convertion\MobPos.cs" />
+    <Compile Include="Convertion\NpcPos.cs" />
+    <Compile Include="Convertion\ObjPos.cs" />
+    <Compile Include="Convertion\PranExpList.cs" />
+    <Compile Include="Convertion\Quest.cs" />
+    <Compile Include="Convertion\Recipe.cs" />
+    <Compile Include="Convertion\RecipeRate.cs" />
+    <Compile Include="Convertion\Reinforce2.cs" />
+    <Compile Include="Convertion\ReinforceA.cs" />
+    <Compile Include="Convertion\SetItem.cs" />
+    <Compile Include="Convertion\SkillData.cs" />
+    <Compile Include="Convertion\SPosition.cs" />
+    <Compile Include="Convertion\StatusPoint.cs" />
+    <Compile Include="Convertion\Title.cs" />
+    <Compile Include="Models\ItemsJson.cs" />
+    <Compile Include="Models\MakeItemsJson.cs" />
+    <Compile Include="Models\MapJson.cs" />
+    <Compile Include="Models\MobPosJson.cs" />
+    <Compile Include="Models\QuestJson.cs" />
+    <Compile Include="Models\RecipeJson.cs" />
+    <Compile Include="Models\SetItemJson.cs" />
+    <Compile Include="Models\SkillDataJson.cs" />
+    <Compile Include="Models\TitleJson.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+         Other similar extension points exist, see Microsoft.Common.targets.
+    <Target Name="BeforeBuild">
+    </Target>
+    <Target Name="AfterBuild">
+    </Target>
+    -->
+</Project>
